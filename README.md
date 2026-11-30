@@ -1,1 +1,1 @@
-https://github.com/quickemoji/zakrivayuschiy-teg-ad
+https://quickemoji.github.io/zakrivayuschiy-teg-ad/
