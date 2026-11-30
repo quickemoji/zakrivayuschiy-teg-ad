@@ -1,0 +1,1 @@
+https://github.com/quickemoji/zakrivayuschiy-teg-ad
